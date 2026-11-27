@@ -12,6 +12,7 @@
 
 * Improve the error returned when the ParallelCluster API endpoint is not known at plan time, e.g. because the API stack has pending changes:
   the misleading `unsupported protocol scheme ""` is replaced by an error that explains the cause and how to fix it.
+* Retry failed ParallelCluster API calls, to reduce the risk of clusters and images being tainted by transient failures.
 
 ## 1.2.0
 
